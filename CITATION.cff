@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Bitte zitieren Sie diese Auswertungssyntax mithilfe der folgenden Angaben."
+type: software
+title: "Auswertungssyntax zu epistemischen Haltungen und allgemeiner Symptomlast"
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/gxchbjsn7s-debug/epistemische-haltungen-ri-clpm"
+authors:
+  - family-names: Stuff
+    given-names: Leonardo
+abstract: >-
+  R-Skripte zur Datenaufbereitung, multiplen Imputation, psychometrischen
+  Prüfung und längsschnittlichen Analyse epistemischer Haltungen und
+  allgemeiner Symptomlast im Rahmen einer Masterarbeit.
+keywords:
+  - epistemisches Vertrauen
+  - epistemisches Misstrauen
+  - epistemische Leichtgläubigkeit
+  - RI-CLPM
+  - multiple Imputation
+  - Psychotherapie

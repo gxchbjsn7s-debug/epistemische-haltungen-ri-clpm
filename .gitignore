@@ -1,0 +1,64 @@
+# R und Entwicklungsumgebungen
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.vscode/
+.idea/
+
+# Betriebssystemdateien
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Klinische Rohdaten, Mappingdateien und Zwischendatensätze
+*.csv
+*.csv2
+*.tsv
+*.txt
+*.xls
+*.xlsx
+*.sav
+*.por
+*.dta
+*.sas7bdat
+*.rds
+*.RDS
+*.RData
+*.rda
+*.parquet
+*.feather
+*.fst
+
+# Erzeugte Berichte, Tabellen und Abbildungen
+*.html
+*.htm
+*.pdf
+*.docx
+*.odt
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.tif
+*.tiff
+*.bmp
+*.eps
+*.tex
+*.log
+
+# Quarto-, knitr- und Cacheverzeichnisse
+*_files/
+*_cache/
+.quarto/
+cache/
+figure/
+figures/
+output/
+outputs/
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*~
+~$*
